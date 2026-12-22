@@ -1,0 +1,36 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: henning-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: henning
+      POSTGRES_PASSWORD: henning_secret
+      POSTGRES_DB: henning
+    ports:
+      - "5435:5432"
+    volumes:
+      - henning_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U henning -d henning"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: henning-redis
+    restart: unless-stopped
+    ports:
+      - "6385:6379"
+    volumes:
+      - henning_redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  henning_pgdata:
+  henning_redisdata:

@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+:root {
+  --verde-amazonia: #0B3D2E;
+  --verde-folha: #2E7D32;
+  --verde-claro: #A7D17F;
+  --areia: #E8DCC6;
+  --grafite: #1A1A1A;
+  --surface-dark: #0D211A;
+  --surface-card-dark: #132B22;
+  --surface: #FFFFFF;
+  --surface-canvas: #F7F9F8;
+  --surface-input: #F3F6F4;
+  --surface-muted: #EBF2EE;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A6356;
+  --text-muted: #8BA196;
+  --border-soft: #D8E5DD;
+  --border-dark: #1E4336;
+}
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #F7F9F8;
+    color: #1A1A1A;
+  }
+
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+::selection {
+  background-color: rgba(46, 125, 50, 0.18);
+  color: #0B3D2E;
+}
+
+/* Surucucu botanical scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(74, 99, 86, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(46, 125, 50, 0.45);
+}
+
+/* Markdown prose inside Surucucu assistant cards */
+.markdown-body {
+  color: #1A1A1A;
+  line-height: 1.65;
+}
+.markdown-body p {
+  margin-bottom: 0.75rem;
+}
+.markdown-body p:last-child {
+  margin-bottom: 0;
+}
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  font-weight: 800;
+  color: #0B3D2E;
+  margin-top: 1.1rem;
+  margin-bottom: 0.45rem;
+  letter-spacing: -0.01em;
+}
+.markdown-body h2 { font-size: 1.1rem; }
+.markdown-body h3 { font-size: 0.98rem; }
+.markdown-body ul, .markdown-body ol {
+  padding-left: 1.35rem;
+  margin-bottom: 0.75rem;
+}
+.markdown-body ul { list-style-type: disc; }
+.markdown-body ol { list-style-type: decimal; }
+.markdown-body li {
+  margin-bottom: 0.3rem;
+  color: #1A1A1A;
+}
+.markdown-body strong {
+  color: #0B3D2E;
+  font-weight: 700;
+}
+.markdown-body a {
+  color: #1565C0;
+  text-decoration: underline;
+  font-weight: 600;
+}
+.markdown-body code {
+  background: #EBF2EE;
+  border: 1px solid #D8E5DD;
+  padding: 0.12rem 0.4rem;
+  border-radius: 0.4rem;
+  font-size: 0.84em;
+  color: #0B3D2E;
+  font-weight: 500;
+}
+.markdown-body pre {
+  background: #0D211A;
+  border: 1px solid #1E4336;
+  border-radius: 0.875rem;
+  padding: 0.95rem;
+  overflow-x: auto;
+  margin-bottom: 0.85rem;
+}
+.markdown-body pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #F5F2EB;
+  font-weight: 400;
+}
+.markdown-body blockquote {
+  border-left: 3px solid #2E7D32;
+  background: #F3F6F4;
+  padding: 0.5rem 0.85rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: #4A6356;
+  margin-bottom: 0.75rem;
+}
