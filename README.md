@@ -1,4 +1,4 @@
-# Henning — Multi-Tenant AI Workspace for E-commerce
+# AI Brain — Multi-Tenant AI Workspace for E-commerce
 
 > **English Summary:** Multi-tenant AI platform for e-commerce operations combining **OpenAI frontier reasoning models via Responses API (streaming + native thinking)**, **shared memory across specialized agents (`pgvector`)**, a **dedicated MCP Hub** (Email, Telegram, and extensible connectors for VTEX, Mercado Livre, and Shopee), an **interactive neural memory graph (`react-force-graph-2d`)**, and **Generative UI** (charts, tables, PDF/XLSX/CSV exports, and human-in-the-loop approval cards). Secured with **PostgreSQL `FORCE ROW LEVEL SECURITY` per `tenant_id`** and a **per-tenant KMS vault (`AES-256-GCM` derived via `HKDF-SHA256`)**.
 
